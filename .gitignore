@@ -1,0 +1,35 @@
+# Local data, credentials, editor settings
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.har
+cookies*.txt
+cookies*.json
+/.agents/
+/.codex/
+/local/
+/private/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Record links and timecodes, not source media
+*.mp4
+*.mkv
+*.flv
+*.mov
+*.mp3
+*.m4a
+*.wav
+*.srt
+*.vtt
+*.ass

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 豆子"
+  short_description: "从豆子的实际案例拆解预期差，检验资金轮动、盈利修复和换股条件"
+  default_prompt: "请用 $ai-douzi 比较牧原、东瑞与等待。假如猪价回升却一直没人抬估值，谁还能赢？如果股价先涨了，什么条件下才值得切换？"
